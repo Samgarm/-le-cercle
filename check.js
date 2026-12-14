@@ -1,0 +1,1 @@
+if(!(window.Promise&&window.fetch&&String.prototype.replaceAll&&Array.prototype.flat)){document.write('<div style="padding:30px;font:16px sans-serif;color:#fff;background:#0b0b14;height:100vh">Ton navigateur est trop ancien pour Le Cercle. Mets à jour Chrome ou ouvre le lien avec Chrome.</div>')}
